@@ -15,4 +15,4 @@ Turn scattered information from stores (Hareruya, Star City Games, Card Kingdom,
 - Not a Scryfall 2.0
 
 ### Current Status
-In development toward **S-0.6.0**
+In development toward **S-0.6.1-BETA**
