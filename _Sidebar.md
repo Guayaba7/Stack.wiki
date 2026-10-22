@@ -7,4 +7,4 @@
 - [7. Full card sheet and Compare](7.-Full-card-sheet-and-Compare)
 - [8. Analysis](8.-Analysis)
 - [9. Inventory (F7) and History (F8)](9.-Inventory-(F7)-and-History-(F8))
-- [10. Prices: where they come from and how they are calculated](10.-Prices:-where-they-come-from-and-how-they-are-calculated)
+- [10. Prices](10.-Prices)
